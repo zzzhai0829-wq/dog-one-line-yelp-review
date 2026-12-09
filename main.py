@@ -9,7 +9,19 @@ the whole review: the dog loved the treat and still gave one star.
 """
 import os
 
-REVIEW = "★☆☆☆☆ The vet smelled like other dogs, poked my butt, and gave me a treat after. One star for the poking, five stars for the treat, so one star because I can't do math."
+# The review is built from its two halves so the star line stays attached to
+# the sentence it scores: the dog's verdict is one star, and the reason is
+# that it cannot do math — the stars are the joke, not a decoration.
+def build_review():
+    stars = "★☆☆☆☆"
+    body = (
+        "The vet smelled like other dogs, poked my butt, and gave me "
+        "a treat after. One star for the poking, five stars for the treat, "
+        "so one star because I can't do math."
+    )
+    return f"{stars} {body}"
+
+REVIEW = build_review()
 
 def main():
     try:
